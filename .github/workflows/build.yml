@@ -20,7 +20,7 @@ on:
       source:
         description: "上游源码"
         required: true
-        default: lyq1996/rtl9617c-openwrt
+        default: crysister/rtl9617c-immortalwrt
         type: choice
         options:
           - lyq1996/rtl9617c-openwrt
@@ -40,7 +40,7 @@ on:
           - pt1500-h10
           - pt1500-h01
           - pt1570-h10-cu
-       #   - pt1570-h10-ct
+          - pt1570-h10-ct
           - pt1570-r10
       upstream_ref:
         description: "上游分支/标签（auto=按源码自动选择）"
@@ -50,7 +50,7 @@ on:
       plugins:
         description: "可选插件（拉到 package/custom；需在 config 里 =y 才会编译）"
         required: false
-        default: none
+        default: all
         type: choice
         options:
           - none
